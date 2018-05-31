@@ -9,6 +9,7 @@ Informal and unscientific. Bold for runtime, italic for build time.
   * **iconv**
   * **gettext**
   * **GNU binutils** (optional, for disassembling IL in verbose mode. we use IBM binutils for building!)
+  * *gcc >=6* (4.x was a "bad vintage")
   * *perl* (for Monodoc)
   * *cmake* (for BoringTLS)
   * *python2* (for building macros for JIT)
