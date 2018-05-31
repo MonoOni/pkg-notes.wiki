@@ -1,5 +1,9 @@
 Informal and unscientific. Bold for runtime, italic for build time.
 
+* CI
+  * git
+  * Java 8 (maybe 7?)
+
 * Mono
   * **libgcc/libstdc++** (part of GCC)
   * **iconv**
@@ -8,7 +12,9 @@ Informal and unscientific. Bold for runtime, italic for build time.
   * *cmake* (for BoringTLS)
   * *python2* (for building macros for JIT)
   * *wget/curl* (for bootstrap)
-  * *autotools*
+  * *bash* (for build scaffolding)
+  * *gmake* (for build scaffolding)
+  * *autotools* (for configure script)
     * *automake*
     * *autoconf*
     * *libtool*
