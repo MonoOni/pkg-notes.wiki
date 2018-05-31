@@ -8,6 +8,7 @@ Informal and unscientific. Bold for runtime, italic for build time.
   * **libgcc/libstdc++** (part of GCC)
   * **iconv**
   * **gettext**
+  * **GNU binutils** (optional, for disassembling IL in verbose mode. we use IBM binutils for building!)
   * *perl* (for Monodoc)
   * *cmake* (for BoringTLS)
   * *python2* (for building macros for JIT)
