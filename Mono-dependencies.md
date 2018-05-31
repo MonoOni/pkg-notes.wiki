@@ -6,9 +6,12 @@ Informal and unscientific. Bold for runtime, italic for build time.
   * **gettext**
   * *perl* (for Monodoc)
   * *cmake* (for BoringTLS)
-  * *python* (for building macros for JIT)
+  * *python2* (for building macros for JIT)
   * *wget/curl* (for bootstrap)
   * *autotools*
+    * *automake*
+    * *autoconf*
+    * *libtool*
 
 * libgdiplus
   * **Glib**
